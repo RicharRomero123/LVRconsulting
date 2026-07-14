@@ -1,0 +1,145 @@
+@import "tailwindcss";
+
+/**
+ * Design tokens de Tesela (docs/02-marca.md).
+ * Todo color, sombra y fuente de la landing sale de aquí: ningún componente
+ * inventa un hex suelto.
+ */
+@theme {
+  /* Marca */
+  --color-brand: #4f46e5;
+  --color-brand-dark: #3730a3;
+  --color-brand-soft: #eef2ff;
+  --color-brand-tint: #e0e7ff;
+
+  /* Secundario y acento */
+  --color-cyan: #06b6d4;
+  --color-cyan-ink: #0e7490;
+  --color-accent: #8b5cf6;
+  --color-accent-ink: #6d28d9;
+
+  /* Estados */
+  --color-success: #10b981;
+  --color-success-ink: #047857;
+  --color-warning: #f59e0b;
+  --color-warning-ink: #b45309;
+  --color-danger: #ef4444;
+  --color-danger-ink: #b91c1c;
+
+  /* Superficies y texto */
+  --color-canvas: #f8fafc;
+  --color-surface: #ffffff;
+  --color-ink: #0f172a;
+  --color-ink-muted: #475569;
+  /* #94A3B8 daba 2.5:1 sobre blanco y reprobaba WCAG AA en microcopy, placeholders
+     y etiquetas de los mockups. Este valor da 4.8:1 y conserva la jerarquía. */
+  --color-ink-subtle: #64748b;
+  --color-line: #e2e8f0;
+  /* El borde de un campo de formulario es un elemento gráfico: exige 3:1 (SC 1.4.11).
+     --color-line (1.2:1) sirve para separar secciones, no para delimitar un input. */
+  --color-line-strong: #64748b;
+
+  /* Tipografía */
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-manrope), var(--font-inter), ui-sans-serif, sans-serif;
+
+  /* Sombras: suaves, nunca duras. Bordes negros prohibidos.
+     No hay sombra de color: un botón índigo con halo índigo (el viejo --shadow-brand)
+     no existe en ningún producto real, solo en las plantillas. */
+  --shadow-soft: 0 1px 2px rgb(15 23 42 / 0.04), 0 4px 16px -4px rgb(15 23 42 / 0.06);
+  --shadow-lift: 0 4px 12px -2px rgb(15 23 42 / 0.06), 0 16px 40px -12px rgb(15 23 42 / 0.14);
+  --shadow-panel: 0 2px 8px -2px rgb(15 23 42 / 0.05), 0 24px 60px -18px rgb(15 23 42 / 0.2);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    /* El navbar sticky no debe tapar el título de la sección al saltar a un ancla. */
+    scroll-padding-top: 6rem;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    background-color: var(--color-canvas);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    /* Ninguna sección puede provocar scroll horizontal en móvil. */
+    overflow-x: clip;
+  }
+
+  ::selection {
+    background-color: var(--color-brand-tint);
+    color: var(--color-brand-dark);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-brand);
+    outline-offset: 2px;
+    border-radius: 4px;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+    letter-spacing: -0.02em;
+  }
+
+  /* Cifras del dashboard alineadas: evita el salto al animar contadores. */
+  .tabular {
+    font-variant-numeric: tabular-nums;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      /* Sin esto, el escalonado del hero (animation-delay inline de hasta 400 ms)
+         seguiría dejando el titular invisible ese tiempo: la duración se acorta,
+         pero el retardo no, y `fill-mode: both` mantiene el estado inicial. */
+      animation-delay: 0s !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+}
+
+@layer components {
+  /**
+   * Entrada del hero en CSS, no en JS. El <h1> es el elemento LCP: animarlo con
+   * `motion` lo enviaba desde el servidor con `opacity: 0` inline, así que la
+   * portada quedaba en blanco hasta que hidratara el JS (y para siempre si fallaba).
+   * Con `animation-fill-mode: both` el estado final se aplica igual, y el bloque
+   * `prefers-reduced-motion` de arriba la reduce a 0.01 ms sin dejar nada invisible.
+   */
+  @keyframes rise {
+    from {
+      opacity: 0;
+      transform: translateY(20px);
+    }
+    to {
+      opacity: 1;
+      transform: none;
+    }
+  }
+
+  .animate-rise {
+    animation: rise 0.6s cubic-bezier(0.22, 1, 0.36, 1) both;
+  }
+
+  /* Rejilla técnica de fondo: discreta, evoca un plano de trabajo. */
+  .bg-grid {
+    background-image:
+      linear-gradient(to right, rgb(15 23 42 / 0.04) 1px, transparent 1px),
+      linear-gradient(to bottom, rgb(15 23 42 / 0.04) 1px, transparent 1px);
+    background-size: 64px 64px;
+  }
+}

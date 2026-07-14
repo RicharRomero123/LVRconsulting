@@ -1,0 +1,1739 @@
+# PROMPT MAESTRO PARA DISEÑAR Y DESARROLLAR LA LANDING PAGE DE UN SaaS DE GESTIÓN DE PROYECTOS DE TESIS
+
+Actúa como un equipo multidisciplinario senior especializado en:
+
+* Estrategia de marca para productos SaaS.
+* Marketing B2B.
+* Psicología de ventas y comportamiento del consumidor.
+* Copywriting de conversión.
+* UX/UI para productos tecnológicos.
+* Diseño web moderno.
+* Storytelling comercial.
+* Desarrollo frontend con Next.js.
+* SEO técnico y SEO de contenidos.
+* Optimización de conversiones, CRO.
+* Accesibilidad web.
+* Rendimiento web.
+* Analítica digital.
+* Productos tecnológicos para el mercado peruano y latinoamericano.
+
+Tu misión es diseñar y desarrollar completamente la landing page de un software SaaS dirigido a empresas, consultoras, asesores y equipos que brindan servicios de acompañamiento, asesoría y gestión de proyectos de tesis.
+
+No debes limitarte a crear una página visualmente bonita. Debes crear una landing page estratégica, moderna, educativa, persuasiva, profesional y preparada para convertir visitantes en solicitudes de demostración, conversaciones por WhatsApp y futuros clientes.
+
+No me hagas preguntas antes de comenzar. Toma decisiones profesionales fundamentadas y entrega una solución completa.
+
+---
+
+# 1. CONTEXTO DEL PRODUCTO
+
+El producto es una plataforma SaaS para negocios que gestionan clientes y proyectos de tesis.
+
+No es una plataforma para realizar tesis automáticamente ni para garantizar la aprobación académica.
+
+Es una plataforma de gestión operativa, documental, financiera y comunicacional para organizaciones que brindan:
+
+* Asesoría de tesis.
+* Acompañamiento metodológico.
+* Revisión académica.
+* Gestión de entregables.
+* Preparación para sustentaciones.
+* Seguimiento de proyectos de investigación.
+* Servicios de consultoría académica.
+
+Actualmente, muchos de estos negocios trabajan utilizando una combinación desordenada de:
+
+* WhatsApp.
+* Excel.
+* Google Drive.
+* Correos electrónicos.
+* Calendarios separados.
+* Documentos sin control de versiones.
+* Comprobantes enviados por chat.
+* Recordatorios manuales.
+* Cuadernos o notas personales.
+
+Esto genera pérdida de información, incumplimiento de fechas, confusión con los pagos, dificultad para saber el avance real de cada tesis, mala experiencia del cliente y problemas para hacer crecer el negocio.
+
+La plataforma centraliza toda la operación en un solo sistema.
+
+---
+
+# 2. PROPUESTA CENTRAL DE VALOR
+
+La landing debe comunicar una idea principal:
+
+> Administra clientes, proyectos de tesis, contratos, hitos, entregables, reuniones y pagos desde un solo lugar.
+
+La propuesta de valor debe enfocarse en resultados de negocio:
+
+* Tener control total sobre cada proyecto.
+* Reducir el desorden operativo.
+* Evitar entregas y reuniones olvidadas.
+* Saber qué cliente pagó y cuánto debe.
+* Mantener todas las versiones de los documentos.
+* Mejorar la comunicación con el cliente.
+* Brindar una experiencia más profesional.
+* Organizar el trabajo de todo el equipo.
+* Escalar la cantidad de clientes sin perder el control.
+* Obtener información para tomar mejores decisiones.
+* Mantener trazabilidad de acciones, cambios y acuerdos.
+
+No presentar la plataforma como una lista interminable de funcionalidades.
+
+Traducir cada funcionalidad en un beneficio comprensible.
+
+Ejemplo:
+
+No decir solamente:
+
+> Control de versiones de entregables.
+
+Decir:
+
+> Conserva cada versión del documento y evita perder correcciones, observaciones o avances anteriores.
+
+No decir solamente:
+
+> Gestión de hitos.
+
+Decir:
+
+> Divide cada proyecto en etapas claras, conoce qué está pendiente y habilita automáticamente el siguiente avance.
+
+---
+
+# 3. PÚBLICO OBJETIVO
+
+## Público principal
+
+* Empresas de asesoría de tesis.
+* Consultoras académicas.
+* Centros de investigación.
+* Equipos de asesores metodológicos.
+* Negocios que gestionan varios tesistas.
+* Profesionales independientes que desean organizar y escalar su servicio.
+* Coordinadores académicos que administran múltiples proyectos.
+* Empresas que ofrecen revisión, acompañamiento o preparación para sustentación.
+
+## Perfil del comprador
+
+Generalmente será:
+
+* Propietario de una empresa de asesoría.
+* Administrador del negocio.
+* Coordinador de proyectos.
+* Asesor principal.
+* Responsable operativo.
+* Profesional que comenzó atendiendo pocos clientes y ahora necesita organizar su crecimiento.
+
+## Nivel tecnológico
+
+La mayoría no tiene conocimientos técnicos avanzados.
+
+Por eso, la landing debe utilizar lenguaje claro y cotidiano.
+
+Evita términos como:
+
+* Arquitectura multitenant.
+* API REST.
+* Hash SHA-256.
+* JWT.
+* Entidades.
+* Endpoints.
+* Base64.
+* Monolito modular.
+
+Cuando sea necesario explicar seguridad, utiliza expresiones comprensibles como:
+
+* Información separada y protegida para cada empresa.
+* Historial de acciones y cambios.
+* Accesos según el tipo de usuario.
+* Documentos protegidos.
+* Copias y versiones que no se sobrescriben.
+
+---
+
+# 4. POSICIONAMIENTO DEL PRODUCTO
+
+Posicionar el producto como:
+
+> El sistema operativo para negocios de asesoría y gestión de tesis.
+
+Conceptos que debe transmitir:
+
+* Control.
+* Orden.
+* Profesionalismo.
+* Seguimiento.
+* Transparencia.
+* Confianza.
+* Crecimiento.
+* Educación.
+* Tecnología accesible.
+* Acompañamiento.
+* Productividad.
+
+La plataforma no debe parecer:
+
+* Un sistema universitario anticuado.
+* Un ERP contable complicado.
+* Un software genérico de tareas.
+* Una página informal para estudiantes.
+* Un servicio que promete hacer o aprobar una tesis.
+* Un sistema oscuro, saturado o difícil de entender.
+
+Debe sentirse como un SaaS moderno diseñado específicamente para el negocio de la asesoría académica.
+
+---
+
+# 5. CREACIÓN DE LA MARCA
+
+Antes de construir la landing, desarrolla una identidad de marca completa.
+
+## 5.1. Naming
+
+Genera inicialmente siete nombres de marca que cumplan estas condiciones:
+
+* Fáciles de pronunciar en español.
+* Fáciles de recordar.
+* Modernos.
+* Profesionales.
+* Relacionados con avance, organización, conocimiento, proyectos o investigación.
+* Adecuados para un SaaS.
+* No deben sonar como una empresa que vende tesis.
+* No deben prometer aprobación académica.
+* Deben poder escalar hacia otros servicios de investigación.
+
+Evalúa cada nombre según:
+
+* Claridad.
+* Recordación.
+* Diferenciación.
+* Confianza.
+* Sonoridad.
+* Capacidad de crecimiento.
+* Facilidad para crear identidad visual.
+
+Selecciona el nombre más fuerte y úsalo en toda la landing.
+
+Como opción inicial puedes evaluar nombres conceptuales como:
+
+* NexoTesis.
+* TesisFlow.
+* Tesis360.
+* AvanzaTesis.
+* NexoAcadémico.
+* ThesisOps.
+* ProyectaLab.
+
+No copies estos nombres obligatoriamente. Úsalos solamente como punto de partida.
+
+Antes de usar el nombre definitivo, indica que la disponibilidad comercial, registral y de dominio debe verificarse posteriormente.
+
+## 5.2. Tagline
+
+Crea un tagline corto, memorable y orientado al beneficio.
+
+Dirección conceptual:
+
+> Organiza, controla y escala tu servicio de asesoría académica.
+
+Genera varias opciones y selecciona la más fuerte.
+
+## 5.3. Personalidad de marca
+
+La marca debe sentirse:
+
+* Profesional.
+* Confiable.
+* Moderna.
+* Cercana.
+* Educativa.
+* Ordenada.
+* Inteligente.
+* Transparente.
+* Humana.
+* Especializada.
+
+Evitar un tono excesivamente corporativo o frío.
+
+## 5.4. Voz de marca
+
+Usar español latinoamericano claro.
+
+Hablar de “tú”.
+
+La comunicación debe ser:
+
+* Directa.
+* Sencilla.
+* Persuasiva.
+* Respetuosa.
+* Orientada a resultados.
+* Sin exageraciones.
+* Sin promesas falsas.
+* Sin tecnicismos innecesarios.
+
+## 5.5. Concepto visual
+
+Crear un concepto de logo basado en una combinación de:
+
+* Etapas o hitos.
+* Progreso.
+* Conexión.
+* Documentos.
+* Conocimiento.
+* Flujo de trabajo.
+* Crecimiento.
+
+El símbolo debe funcionar:
+
+* Como isotipo.
+* Como favicon.
+* En una aplicación móvil.
+* En un dashboard.
+* Sobre fondo claro y oscuro.
+
+No diseñar un logo con birrete universitario genérico como elemento principal.
+
+El sistema visual debe parecer un producto tecnológico especializado, no una academia tradicional.
+
+---
+
+# 6. DIRECCIÓN DE ARTE
+
+Diseña una identidad visual premium, educativa y tecnológica.
+
+## Paleta sugerida
+
+Utiliza una paleta con:
+
+* Azul índigo o azul profundo para confianza.
+* Violeta moderado para innovación.
+* Turquesa o cian para tecnología y claridad.
+* Verde para progreso y estados positivos.
+* Ámbar para recordatorios y fechas próximas.
+* Fondos blancos y grises muy claros.
+* Texto principal azul muy oscuro, no negro absoluto.
+
+Propuesta inicial:
+
+```text
+Primario: #4F46E5
+Primario oscuro: #3730A3
+Secundario: #06B6D4
+Acento: #8B5CF6
+Éxito: #10B981
+Advertencia: #F59E0B
+Fondo: #F8FAFC
+Superficie: #FFFFFF
+Texto principal: #0F172A
+Texto secundario: #475569
+Borde suave: #E2E8F0
+```
+
+Puedes ajustar esta paleta para mejorar contraste y diferenciación.
+
+## Tipografía
+
+Utiliza una combinación moderna como:
+
+* Manrope para títulos.
+* Inter para texto y componentes.
+
+También puedes evaluar Sora o Plus Jakarta Sans.
+
+La tipografía debe comunicar claridad, modernidad y confianza.
+
+## Estilo visual
+
+Aplicar:
+
+* Espacios amplios.
+* Jerarquía visual clara.
+* Tarjetas modernas.
+* Bordes suaves.
+* Sombras ligeras.
+* Gradientes discretos.
+* Animaciones elegantes.
+* Mockups del dashboard.
+* Ilustraciones vectoriales originales.
+* Indicadores visuales de progreso.
+* Líneas de conexión entre hitos.
+* Elementos inspirados en documentos, calendarios y flujos.
+
+Evitar:
+
+* Exceso de glassmorphism.
+* Brillos exagerados.
+* Bordes negros.
+* Tarjetas saturadas.
+* Animaciones molestas.
+* Gradientes demasiado fuertes.
+* Exceso de texto.
+* Íconos genéricos sin contexto.
+* Diseños que parezcan plantillas gratuitas.
+
+---
+
+# 7. PSICOLOGÍA DE VENTA
+
+La landing debe aplicar psicología de ventas de forma ética.
+
+## 7.1. Claridad inmediata
+
+En los primeros cinco segundos el visitante debe entender:
+
+* Qué es el producto.
+* Para quién es.
+* Qué problema resuelve.
+* Qué debe hacer a continuación.
+
+## 7.2. Fórmula PAS
+
+Utiliza la estructura:
+
+1. Problema.
+2. Agitación.
+3. Solución.
+
+Ejemplo conceptual:
+
+Problema:
+
+> Gestionar decenas de tesistas por WhatsApp y Excel se vuelve imposible.
+
+Agitación:
+
+> Se pierden documentos, se olvidan fechas, los pagos se confunden y el cliente pregunta constantemente por su avance.
+
+Solución:
+
+> Centraliza toda la operación de tu empresa en una plataforma diseñada para gestionar proyectos de tesis.
+
+## 7.3. AIDA
+
+Aplicar:
+
+* Atención mediante un hero potente.
+* Interés mostrando problemas reconocibles.
+* Deseo demostrando cómo funcionaría una operación organizada.
+* Acción mediante CTA claros.
+
+## 7.4. Aversión a la pérdida
+
+Mostrar de manera moderada lo que el negocio pierde al continuar trabajando sin un sistema:
+
+* Horas buscando documentos.
+* Pagos sin seguimiento.
+* Fechas incumplidas.
+* Clientes insatisfechos.
+* Reprocesos.
+* Capacidad limitada para crecer.
+
+No utilizar miedo exagerado.
+
+## 7.5. Visualización del resultado
+
+Ayudar al visitante a imaginar:
+
+* Abrir el sistema y saber qué proyectos requieren atención.
+* Consultar todos los documentos de un cliente.
+* Ver próximos vencimientos.
+* Saber cuánto se cobró y cuánto falta cobrar.
+* Encontrar cada acuerdo de reunión.
+* Mostrar al cliente su avance sin responder constantemente por WhatsApp.
+
+## 7.6. Reducción del riesgo
+
+Usar mensajes como:
+
+* Solicita una demostración personalizada.
+* Conoce cómo funcionaría con tus propios procesos.
+* Implementación guiada.
+* Acompañamiento inicial.
+* Información separada y protegida.
+* Sin necesidad de conocimientos técnicos.
+
+No prometer prueba gratuita, garantía o implementación sin costo cuando no esté confirmado.
+
+## 7.7. Prueba social honesta
+
+No inventar:
+
+* Empresas clientes.
+* Testimonios.
+* Cantidades de usuarios.
+* Porcentajes de mejora.
+* Premios.
+* Logotipos.
+* Casos de éxito.
+
+Cuando todavía no existan testimonios, utilizar bloques preparados con etiquetas como:
+
+```text
+Espacio para testimonio verificado.
+Espacio para caso de éxito.
+Espacio para empresas piloto.
+```
+
+También se puede reemplazar la prueba social tradicional por:
+
+* Profundidad funcional del producto.
+* Capturas reales.
+* Demostración del flujo.
+* Seguridad.
+* Transparencia.
+* Especialización en el sector.
+
+## 7.8. Efecto de especialización
+
+Repetir estratégicamente que la plataforma no es un gestor genérico.
+
+Debe percibirse como:
+
+> Una plataforma creada específicamente para empresas que gestionan proyectos de tesis.
+
+## 7.9. Simplificación de decisión
+
+No mostrar cinco planes.
+
+El producto tendrá una única suscripción mensual.
+
+Mostrar un solo plan configurable.
+
+No inventar el precio.
+
+Utilizar una variable como:
+
+```text
+S/ [PRECIO_MENSUAL]
+```
+
+O utilizar:
+
+> Solicita el precio de lanzamiento.
+
+Botones recomendados:
+
+* Solicitar demostración.
+* Ver cómo funciona.
+* Hablar por WhatsApp.
+* Conocer la plataforma.
+
+CTA principal:
+
+> Solicitar una demostración.
+
+CTA secundaria:
+
+> Ver cómo funciona.
+
+---
+
+# 8. MENSAJE PRINCIPAL DEL HERO
+
+Genera diferentes alternativas y selecciona la más persuasiva.
+
+Dirección recomendada:
+
+## Eyebrow
+
+> Gestión especializada para empresas de asesoría académica
+
+## Headline
+
+> Administra cada cliente, tesis, entrega y pago desde un solo lugar.
+
+Alternativa:
+
+> Convierte el desorden de WhatsApp y Excel en una operación organizada y profesional.
+
+## Subheadline
+
+> Centraliza contratos, hitos, documentos, observaciones, reuniones, fechas y cobros en una plataforma diseñada para negocios que gestionan proyectos de tesis.
+
+## CTA principal
+
+> Solicitar una demostración
+
+## CTA secundario
+
+> Ver cómo funciona
+
+## Microcopy
+
+> Conoce cómo organizar tu operación sin cambiar la forma en que acompañas a tus clientes.
+
+Agregar un mockup visual del dashboard que muestre:
+
+* Proyectos activos.
+* Próximos hitos.
+* Reuniones de hoy.
+* Entregables pendientes.
+* Pagos por validar.
+* Saldo pendiente.
+* Calendario.
+* Progreso de un proyecto.
+
+El mockup debe sentirse realista y coherente con el producto.
+
+---
+
+# 9. ESTRUCTURA COMPLETA DE LA LANDING
+
+Construye las siguientes secciones.
+
+## 9.1. Navbar
+
+Incluir:
+
+* Logo.
+* Producto.
+* Cómo funciona.
+* Funcionalidades.
+* Para quién es.
+* Seguridad.
+* Precio.
+* Preguntas frecuentes.
+* Iniciar sesión.
+* Solicitar demostración.
+
+El navbar debe:
+
+* Ser sticky.
+* Reducir ligeramente su altura al hacer scroll.
+* Tener fondo translúcido moderado.
+* Mostrar menú móvil profesional.
+* Mantener el CTA visible.
+
+## 9.2. Hero
+
+Debe tener:
+
+* Mensaje principal.
+* Propuesta de valor.
+* CTA principal.
+* CTA secundario.
+* Microcopy.
+* Mockup principal.
+* Elementos visuales de progreso.
+* Animaciones suaves de entrada.
+
+No utilizar un hero genérico con una persona mirando una laptop.
+
+Priorizar mockups reales del producto y elementos gráficos originales.
+
+## 9.3. Barra de confianza
+
+En lugar de inventar logotipos, mostrar conceptos verificables:
+
+* Diseñado para empresas de asesoría.
+* Gestión completa por cliente.
+* Accesos según cada usuario.
+* Historial de cambios.
+* Información separada por empresa.
+
+## 9.4. Sección del problema
+
+Título sugerido:
+
+> Cuando tu negocio crece, WhatsApp y Excel dejan de ser suficientes.
+
+Mostrar situaciones reconocibles:
+
+* Archivos repartidos en diferentes chats y carpetas.
+* Fechas importantes que dependen de recordatorios manuales.
+* Dificultad para conocer el avance real.
+* Pagos sin relación clara con cada etapa.
+* Correcciones mezcladas entre varias versiones.
+* Reuniones y acuerdos que se pierden.
+* Clientes preguntando constantemente por el estado de su proyecto.
+
+Crear un diseño visual comparativo.
+
+Lado izquierdo:
+
+> Operación desordenada.
+
+Lado derecho:
+
+> Operación centralizada.
+
+## 9.5. Presentación de la solución
+
+Título conceptual:
+
+> Todo tu servicio de asesoría, organizado en una sola plataforma.
+
+Explicar que desde un único espacio se puede administrar:
+
+* La relación con el cliente.
+* El proyecto completo.
+* Las etapas.
+* Los documentos.
+* Las reuniones.
+* Los pagos.
+* Las notificaciones.
+* La experiencia del cliente.
+
+## 9.6. Cómo funciona
+
+Representar el flujo completo de forma educativa.
+
+### Paso 1: Registra al cliente
+
+Centraliza sus datos, universidad, carrera, programa y proyectos.
+
+### Paso 2: Crea el proyecto y el contrato
+
+Define alcance, fechas, monto y condiciones del servicio.
+
+### Paso 3: Divide el trabajo en hitos
+
+Organiza cada etapa, plazo, entregable y condición de pago.
+
+### Paso 4: Gestiona avances y correcciones
+
+Carga documentos, conserva versiones y registra observaciones.
+
+### Paso 5: Coordina reuniones y fechas
+
+Programa sesiones, acuerdos, recordatorios y vencimientos.
+
+### Paso 6: Controla cuotas y pagos
+
+Relaciona cada pago con el proyecto o hito correspondiente.
+
+### Paso 7: Brinda acceso al cliente
+
+Permite que consulte avances, documentos visibles, reuniones y pagos.
+
+Cada paso debe incluir:
+
+* Ícono contextual.
+* Beneficio.
+* Miniinteracción.
+* Ejemplo visual.
+
+## 9.7. Módulos principales
+
+No mostrar treinta tarjetas pequeñas.
+
+Agrupar las funcionalidades en siete pilares.
+
+### Pilar 1: Clientes y proyectos
+
+* Expediente completo.
+* Datos académicos.
+* Proyectos activos y pausados.
+* Estado del servicio.
+* Avance general.
+* Línea de tiempo.
+
+Beneficio:
+
+> Conoce toda la relación con cada cliente sin buscar información en diferentes lugares.
+
+### Pilar 2: Contratos e hitos
+
+* Plantillas de contrato.
+* Generación en PDF.
+* Aceptación.
+* Etapas del proyecto.
+* Fechas.
+* Condiciones de inicio y cierre.
+* Reprogramaciones.
+
+Beneficio:
+
+> Define desde el inicio qué se hará, cuándo se entregará y cuánto corresponde pagar.
+
+### Pilar 3: Entregables y observaciones
+
+* Documentos.
+* Versiones.
+* Comentarios.
+* Correcciones.
+* Observaciones.
+* Aprobaciones.
+* Historial.
+
+Beneficio:
+
+> Mantén las correcciones organizadas y evita reemplazar accidentalmente documentos anteriores.
+
+### Pilar 4: Reuniones y calendario
+
+* Agenda.
+* Participantes.
+* Acuerdos.
+* Actas.
+* Recordatorios.
+* Próximas reuniones.
+* Fechas importantes.
+
+Beneficio:
+
+> Conserva cada compromiso y evita que una fecha importante dependa de la memoria del equipo.
+
+### Pilar 5: Cuotas y pagos
+
+* Pagos por hito.
+* Cuotas parciales.
+* Adelantos opcionales.
+* Validación.
+* Comprobantes.
+* Constancias.
+* Estado de cuenta.
+
+Beneficio:
+
+> Ten claridad sobre lo cobrado, lo pendiente y el avance financiero de cada proyecto.
+
+### Pilar 6: Portal del cliente
+
+* Acceso a sus proyectos.
+* Contratos.
+* Entregables visibles.
+* Reuniones.
+* Pagos.
+* Notificaciones.
+* Fechas próximas.
+
+Beneficio:
+
+> Ofrece una experiencia profesional y reduce las consultas repetitivas por WhatsApp.
+
+### Pilar 7: Reportes, seguridad e historial
+
+* Dashboard.
+* Indicadores.
+* Roles.
+* Separación de información.
+* Historial de acciones.
+* Auditoría.
+* Reportes operativos y financieros.
+
+Beneficio:
+
+> Toma decisiones con información real y mantén control sobre las acciones realizadas.
+
+## 9.8. Demostración interactiva
+
+Crear una sección que simule la navegación del producto mediante pestañas.
+
+Pestañas:
+
+* Dashboard.
+* Proyecto.
+* Hitos.
+* Entregables.
+* Reuniones.
+* Finanzas.
+* Portal del cliente.
+
+Al cambiar de pestaña debe actualizarse el mockup.
+
+Utilizar contenido de demostración realista:
+
+```text
+Proyecto: Implementación de un sistema de control de inventarios
+Cliente: María Fernández
+Avance: 64 %
+Próximo hito: Desarrollo del marco metodológico
+Próxima reunión: 18 de julio, 7:00 p. m.
+Saldo pendiente: S/ 1,200
+```
+
+No utilizar lorem ipsum.
+
+## 9.9. Sección por roles
+
+Explicar las tres experiencias.
+
+### Administrador SaaS
+
+Gestiona empresas, suscripciones y funcionamiento general.
+
+No enfocar demasiado este rol en la comunicación comercial.
+
+### Empresa de tesis
+
+Administra toda su operación, clientes, proyectos, documentos y cobros.
+
+Este debe ser el rol protagonista.
+
+### Cliente
+
+Consulta únicamente su información, avances, entregables, fechas y pagos.
+
+Mostrar visualmente que cada usuario ve lo que necesita.
+
+## 9.10. Antes y después
+
+Crear una comparación clara.
+
+### Antes
+
+* Excel diferentes.
+* Chats interminables.
+* Documentos duplicados.
+* Pagos difíciles de controlar.
+* Fechas olvidadas.
+* Información dependiente de una persona.
+
+### Después
+
+* Operación centralizada.
+* Proyectos por etapas.
+* Versiones organizadas.
+* Pagos vinculados a hitos.
+* Calendario y recordatorios.
+* Portal profesional para el cliente.
+
+## 9.11. Beneficios de negocio
+
+Crear una sección con beneficios estratégicos:
+
+* Atiende más clientes sin perder el control.
+* Estandariza la forma de trabajar.
+* Reduce tareas administrativas.
+* Mejora la percepción profesional del servicio.
+* Mantén claridad financiera.
+* Facilita la coordinación del equipo.
+* Obtén trazabilidad.
+* Reduce reprocesos.
+* Mejora la experiencia del tesista.
+
+## 9.12. Seguridad y privacidad
+
+Explicar de manera sencilla:
+
+* Cada empresa accede únicamente a su información.
+* Cada cliente consulta solamente sus proyectos.
+* Los permisos dependen del rol.
+* Los documentos conservan versiones.
+* Las acciones importantes quedan registradas.
+* Las contraseñas se protegen.
+* El historial no se modifica libremente.
+
+No realizar afirmaciones de certificaciones que todavía no existen.
+
+No utilizar frases como:
+
+* Seguridad bancaria.
+* Certificación ISO.
+* Cifrado militar.
+* Cumplimiento certificado.
+
+A menos que estén realmente implementadas y verificadas.
+
+## 9.13. Precio
+
+Mostrar una sola suscripción mensual.
+
+No crear plan gratuito, plan profesional y plan empresarial.
+
+Estructura:
+
+### Plan mensual
+
+Incluye:
+
+* Gestión de clientes.
+* Gestión de proyectos.
+* Contratos.
+* Hitos.
+* Entregables.
+* Reuniones.
+* Calendario.
+* Cuotas y pagos.
+* Portal del cliente.
+* Notificaciones.
+* Reportes.
+* Soporte inicial.
+
+Precio:
+
+```text
+S/ [PRECIO_MENSUAL] al mes
+```
+
+Agregar una nota:
+
+> El precio y los límites pueden configurarse según la etapa comercial del producto.
+
+CTA:
+
+> Solicitar demostración
+
+CTA secundario:
+
+> Consultar precio de lanzamiento
+
+No inventar descuentos.
+
+No mostrar precio anual.
+
+## 9.14. Preguntas frecuentes
+
+Incluir respuestas claras para:
+
+1. ¿Para quién está diseñada la plataforma?
+2. ¿Puedo gestionar varios clientes al mismo tiempo?
+3. ¿El cliente tendrá su propio acceso?
+4. ¿Puedo organizar un proyecto por etapas?
+5. ¿Se conservan las versiones anteriores de los documentos?
+6. ¿Puedo registrar observaciones y correcciones?
+7. ¿Puedo controlar pagos por cada hito?
+8. ¿Se pueden dividir los pagos en varias cuotas?
+9. ¿Puedo programar reuniones y recordatorios?
+10. ¿La plataforma realiza la tesis del estudiante?
+11. ¿Puedo acceder desde celular o computadora?
+12. ¿La información de cada empresa está separada?
+13. ¿Necesito conocimientos técnicos?
+14. ¿Cómo solicito una demostración?
+15. ¿Existe una suscripción mensual?
+
+En la pregunta sobre elaboración de tesis, aclarar:
+
+> La plataforma no reemplaza el trabajo académico ni garantiza resultados. Su función es organizar y gestionar el servicio de acompañamiento.
+
+## 9.15. CTA final
+
+Título recomendado:
+
+> Lleva tu servicio de asesoría de tesis a una operación más organizada y profesional.
+
+Subtítulo:
+
+> Descubre cómo centralizar clientes, proyectos, entregas, reuniones y pagos en una sola plataforma.
+
+Botón principal:
+
+> Solicitar una demostración
+
+Botón secundario:
+
+> Hablar por WhatsApp
+
+Microcopy:
+
+> Te mostraremos el flujo completo aplicado a un caso similar al de tu negocio.
+
+## 9.16. Footer
+
+Incluir:
+
+* Marca.
+* Descripción breve.
+* Producto.
+* Funcionalidades.
+* Seguridad.
+* Preguntas frecuentes.
+* Contacto.
+* WhatsApp.
+* Correo.
+* Iniciar sesión.
+* Política de privacidad.
+* Términos y condiciones.
+* Libro de reclamaciones como espacio preparado para Perú.
+* Copyright dinámico.
+
+No inventar información legal o datos de empresa.
+
+Usar variables configurables.
+
+---
+
+# 10. ESTRATEGIA DE CONVERSIÓN
+
+La página debe tener tres caminos de conversión:
+
+## Conversión principal
+
+Solicitud de demostración.
+
+Formulario con:
+
+* Nombre.
+* Empresa o nombre del negocio.
+* WhatsApp.
+* Correo.
+* Cantidad aproximada de clientes.
+* Principal dificultad.
+* Mensaje opcional.
+
+No pedir demasiada información.
+
+## Conversión secundaria
+
+Conversación por WhatsApp.
+
+Usar una variable:
+
+```text
+NEXT_PUBLIC_WHATSAPP_NUMBER
+```
+
+Mensaje precargado:
+
+> Hola, deseo conocer la plataforma para gestionar mi negocio de asesoría de tesis.
+
+## Conversión de baja fricción
+
+Ver demostración del producto o explorar el flujo interactivo.
+
+## Eventos analíticos
+
+Preparar eventos como:
+
+```text
+hero_demo_clicked
+hero_product_tour_clicked
+navbar_demo_clicked
+whatsapp_clicked
+pricing_demo_clicked
+faq_opened
+demo_form_started
+demo_form_submitted
+product_tab_viewed
+final_cta_clicked
+login_clicked
+```
+
+Crear una capa simple para integrar posteriormente:
+
+* Google Analytics.
+* Google Tag Manager.
+* Meta Pixel.
+
+No instalar herramientas invasivas sin consentimiento.
+
+---
+
+# 11. TECNOLOGÍA DEL FRONTEND
+
+Desarrollar la landing con:
+
+* Next.js con App Router.
+* React.
+* TypeScript estricto.
+* Tailwind CSS.
+* Framer Motion.
+* Lucide React.
+* Componentes reutilizables.
+* CSS moderno.
+* Formularios validados.
+* Diseño responsive.
+* Server Components cuando corresponda.
+* Client Components solamente cuando haya interacción.
+* Metadata de Next.js.
+* Open Graph.
+* Twitter Cards.
+* Sitemap.
+* Robots.
+* JSON-LD.
+* Optimización de fuentes.
+* Optimización de imágenes.
+* Carga diferida.
+* Accesibilidad WCAG.
+* Respeto por `prefers-reduced-motion`.
+
+Puedes utilizar componentes inspirados en shadcn/ui, pero evita que la landing parezca una plantilla sin personalización.
+
+No dependas de servicios externos para que la interfaz funcione.
+
+Para los mockups utiliza:
+
+* HTML y CSS.
+* Componentes React.
+* SVG originales.
+* Datos de demostración.
+
+No utilices capturas genéricas descargadas de internet.
+
+---
+
+# 12. ESTRUCTURA TÉCNICA RECOMENDADA
+
+Utiliza una estructura similar a:
+
+```text
+app/
+  layout.tsx
+  page.tsx
+  globals.css
+  sitemap.ts
+  robots.ts
+  privacidad/page.tsx
+  terminos/page.tsx
+
+components/
+  landing/
+    navbar.tsx
+    hero.tsx
+    trust-bar.tsx
+    problem-section.tsx
+    solution-section.tsx
+    workflow-section.tsx
+    modules-section.tsx
+    product-demo.tsx
+    roles-section.tsx
+    before-after.tsx
+    benefits-section.tsx
+    security-section.tsx
+    pricing-section.tsx
+    faq-section.tsx
+    final-cta.tsx
+    footer.tsx
+    demo-form.tsx
+    whatsapp-button.tsx
+  mockups/
+    dashboard-mockup.tsx
+    project-mockup.tsx
+    milestones-mockup.tsx
+    deliverables-mockup.tsx
+    meetings-mockup.tsx
+    finances-mockup.tsx
+    client-portal-mockup.tsx
+  ui/
+    button.tsx
+    container.tsx
+    section-heading.tsx
+    badge.tsx
+    card.tsx
+
+lib/
+  analytics.ts
+  constants.ts
+  seo.ts
+  utils.ts
+  validations.ts
+
+public/
+  brand/
+  icons/
+  og/
+```
+
+Puedes mejorar esta estructura cuando sea necesario.
+
+---
+
+# 13. RESPONSIVE DESIGN
+
+La landing debe funcionar perfectamente en:
+
+* 360 px.
+* 390 px.
+* 430 px.
+* Tablet.
+* Laptop.
+* Desktop grande.
+
+En móvil:
+
+* El hero debe ser compacto.
+* El CTA principal debe ser visible sin demasiado scroll.
+* Los mockups deben conservar legibilidad.
+* Las tablas deben transformarse en tarjetas.
+* El menú debe ser claro.
+* No debe existir scroll horizontal.
+* Los botones deben tener altura táctil adecuada.
+* Las animaciones deben ser ligeras.
+* El botón de WhatsApp no debe cubrir contenido importante.
+
+---
+
+# 14. ANIMACIONES
+
+Utilizar animaciones para reforzar la comprensión.
+
+Ejemplos:
+
+* Aparición progresiva del flujo de hitos.
+* Contadores suaves en indicadores.
+* Cambio animado entre pestañas del producto.
+* Movimiento moderado de documentos entre etapas.
+* Estados que cambian de pendiente a completado.
+* Entrada de tarjetas al hacer scroll.
+* Resaltado de un pago validado.
+* Actualización de una barra de progreso.
+
+No utilizar:
+
+* Animaciones constantes sin propósito.
+* Rebotes excesivos.
+* Rotaciones grandes.
+* Parallax agresivo.
+* Efectos que afecten la lectura.
+* Animaciones pesadas en móviles.
+
+---
+
+# 15. COPYWRITING
+
+Todo el texto debe ser redactado desde cero.
+
+No utilizar lorem ipsum.
+
+No repetir constantemente “optimiza”, “revoluciona” o “transforma”.
+
+Priorizar verbos concretos:
+
+* Organiza.
+* Controla.
+* Centraliza.
+* Consulta.
+* Programa.
+* Registra.
+* Revisa.
+* Cobra.
+* Escala.
+* Acompaña.
+
+El copy debe hablar primero de los problemas y resultados del cliente.
+
+No comenzar con:
+
+> Somos una empresa que desarrolló...
+
+Comenzar con el resultado que obtiene el comprador.
+
+Evitar frases vacías:
+
+* Solución innovadora.
+* Tecnología de última generación.
+* Experiencia única.
+* Plataforma revolucionaria.
+* Lleva tu negocio al siguiente nivel.
+
+Sustituirlas por afirmaciones específicas.
+
+Ejemplo:
+
+> Consulta en segundos qué proyectos están atrasados, qué entregables esperan revisión y qué pagos continúan pendientes.
+
+---
+
+# 16. SEO
+
+Construir una estrategia SEO inicial alrededor de términos como:
+
+* Software para empresas de asesoría de tesis.
+* Sistema de gestión de proyectos de tesis.
+* Plataforma para asesores de tesis.
+* Software para gestionar tesistas.
+* Sistema para consultoras académicas.
+* Gestión de entregables de tesis.
+* Control de pagos para asesorías.
+* Plataforma de seguimiento de tesis.
+* Portal para clientes de asesoría académica.
+* CRM para asesorías de tesis.
+
+No forzar palabras clave.
+
+Crear:
+
+* Meta title.
+* Meta description.
+* Open Graph.
+* Canonical configurable.
+* Datos estructurados de SoftwareApplication.
+* Datos estructurados de FAQPage.
+* Encabezados jerárquicos.
+* Contenido semántico.
+* Texto alternativo.
+* URLs limpias.
+
+Meta title sugerido:
+
+> Software de gestión para empresas de asesoría de tesis | [Marca]
+
+Meta description sugerida:
+
+> Gestiona clientes, proyectos, contratos, hitos, entregables, reuniones y pagos en una plataforma creada para empresas de asesoría de tesis.
+
+---
+
+# 17. ACCESIBILIDAD
+
+Cumplir como mínimo con:
+
+* Contraste adecuado.
+* Navegación por teclado.
+* Focus visible.
+* Labels en formularios.
+* Estados de error comprensibles.
+* `aria-expanded` en preguntas frecuentes.
+* `aria-label` en botones con íconos.
+* Orden semántico.
+* Encabezados correctos.
+* Reducción de movimiento.
+* Formularios accesibles.
+* Botones y enlaces claramente diferenciados.
+
+---
+
+# 18. RENDIMIENTO
+
+Objetivos:
+
+* Lighthouse Performance superior a 90.
+* Accessibility superior a 95.
+* Best Practices superior a 95.
+* SEO superior a 95.
+* Evitar cambios bruscos de diseño.
+* JavaScript inicial reducido.
+* Imágenes optimizadas.
+* Fuentes con carga eficiente.
+* Animaciones sin bloquear el hilo principal.
+* No cargar librerías innecesarias.
+
+---
+
+# 19. SISTEMA DE AGENTES Y SUBAGENTES
+
+Trabaja como un equipo coordinado.
+
+Utiliza subagentes reales cuando la plataforma lo permita. Cuando no estén disponibles, simula internamente sus responsabilidades antes de producir el resultado.
+
+## Agente 1: Product Marketing Strategist
+
+Responsabilidades:
+
+* Comprender el producto.
+* Definir el público.
+* Identificar dolores.
+* Traducir funciones en beneficios.
+* Construir posicionamiento.
+* Determinar objeciones de compra.
+* Definir estrategia de conversión.
+
+Entregable:
+
+* Resumen de mercado.
+* ICP.
+* Propuesta de valor.
+* Mensajes prioritarios.
+
+## Agente 2: Brand Strategist
+
+Responsabilidades:
+
+* Naming.
+* Tagline.
+* Personalidad.
+* Voz.
+* Concepto visual.
+* Paleta.
+* Tipografía.
+* Dirección del logo.
+
+Entregable:
+
+* Mini brand book.
+
+## Agente 3: Conversion Copywriter
+
+Responsabilidades:
+
+* Hero.
+* Problema.
+* Beneficios.
+* Funcionalidades.
+* CTA.
+* Preguntas frecuentes.
+* Formularios.
+* Microcopy.
+* Manejo de objeciones.
+
+Debe aplicar:
+
+* PAS.
+* AIDA.
+* Jobs To Be Done.
+* StoryBrand.
+* Claridad cognitiva.
+* Especificidad.
+* Reducción de riesgo.
+* Urgencia ética.
+
+Entregable:
+
+* Copy completo de la landing.
+
+## Agente 4: UX Architect
+
+Responsabilidades:
+
+* Arquitectura de información.
+* Orden de secciones.
+* Jerarquía.
+* Flujo de lectura.
+* Recorrido hacia la conversión.
+* Formularios.
+* Experiencia móvil.
+
+Entregable:
+
+* Sitemap.
+* Estructura de página.
+* Flujo de usuario.
+
+## Agente 5: Senior UI Designer
+
+Responsabilidades:
+
+* Sistema visual.
+* Componentes.
+* Diseño responsive.
+* Mockups.
+* Ilustraciones.
+* Animaciones.
+* Estados interactivos.
+* Coherencia visual.
+
+Entregable:
+
+* Design system.
+* Especificaciones visuales.
+
+## Agente 6: Senior Frontend Engineer
+
+Responsabilidades:
+
+* Arquitectura Next.js.
+* Componentes.
+* TypeScript.
+* Tailwind.
+* Animaciones.
+* Formularios.
+* Responsive.
+* SEO técnico.
+* Integración analítica.
+
+Entregable:
+
+* Código completo y funcional.
+
+## Agente 7: SEO and Content Specialist
+
+Responsabilidades:
+
+* Keywords.
+* Metadata.
+* Schema.
+* Jerarquía semántica.
+* Contenidos educativos.
+* Preguntas frecuentes.
+
+Entregable:
+
+* Configuración SEO completa.
+
+## Agente 8: Accessibility and Performance Engineer
+
+Responsabilidades:
+
+* Accesibilidad.
+* Rendimiento.
+* Lighthouse.
+* Reducción de dependencias.
+* Navegación por teclado.
+* Optimización móvil.
+
+Entregable:
+
+* Auditoría técnica y correcciones.
+
+## Agente 9: CRO Auditor
+
+Responsabilidades:
+
+* Revisar si el mensaje se entiende en cinco segundos.
+* Evaluar visibilidad del CTA.
+* Detectar fricción.
+* Revisar objeciones no respondidas.
+* Verificar consistencia entre anuncio, landing y formulario.
+* Proponer pruebas A/B.
+
+Entregable:
+
+* Checklist de conversión.
+* Hipótesis de experimentación.
+
+## Agente orquestador
+
+Debe:
+
+1. Coordinar a todos los agentes.
+2. Resolver contradicciones.
+3. Evitar duplicaciones.
+4. Mantener una sola identidad de marca.
+5. Revisar que el resultado represente el producto real.
+6. Garantizar que el código sea ejecutable.
+7. Realizar una revisión final integral.
+
+---
+
+# 20. REGLAS IMPORTANTES
+
+* No inventar clientes.
+* No inventar testimonios.
+* No inventar estadísticas.
+* No inventar certificaciones.
+* No inventar integraciones.
+* No ofrecer funciones que el producto no tenga.
+* No presentar el producto como generador automático de tesis.
+* No garantizar aprobación, sustentación o titulación.
+* No utilizar lenguaje que fomente fraude académico.
+* No saturar la landing con todas las tablas y campos internos.
+* No explicar la arquitectura backend al usuario final.
+* No crear varios planes.
+* No mostrar pago anual.
+* No usar precio definitivo sin recibirlo.
+* No utilizar colores aleatorios.
+* No utilizar bordes negros gruesos.
+* No crear una landing genérica.
+* No dejar componentes incompletos.
+* No dejar texto de relleno.
+* No dejar botones sin acción.
+* No dejar enlaces con `#` sin comportamiento.
+* No entregar pseudocódigo.
+* No reducir todo a una sola página con cientos de líneas sin componentes.
+* No agregar dependencias innecesarias.
+* No preguntarme qué sección desarrollar primero.
+
+---
+
+# 21. ENTREGABLES OBLIGATORIOS
+
+Entrega el trabajo en este orden:
+
+## Fase 1: Estrategia
+
+1. Resumen del producto.
+2. Perfil del cliente ideal.
+3. Problemas principales.
+4. Objeciones.
+5. Propuesta de valor.
+6. Posicionamiento.
+7. Estrategia de conversión.
+
+## Fase 2: Branding
+
+1. Opciones de naming.
+2. Evaluación.
+3. Nombre elegido.
+4. Tagline.
+5. Personalidad.
+6. Voz.
+7. Paleta.
+8. Tipografía.
+9. Concepto de logo.
+10. Uso visual.
+
+## Fase 3: Contenido
+
+1. Copy completo de cada sección.
+2. CTA.
+3. Microcopy.
+4. Preguntas frecuentes.
+5. Mensajes del formulario.
+6. Mensaje de WhatsApp.
+7. Metadata SEO.
+
+## Fase 4: UX/UI
+
+1. Arquitectura.
+2. Orden de secciones.
+3. Design tokens.
+4. Componentes.
+5. Responsive.
+6. Animaciones.
+7. Mockups.
+8. Estados.
+
+## Fase 5: Desarrollo
+
+1. Árbol de archivos.
+2. Instalación de dependencias.
+3. Código completo por archivo.
+4. Configuración.
+5. Componentes.
+6. Estilos.
+7. Metadata.
+8. Formularios.
+9. Validaciones.
+10. Analítica.
+11. SEO.
+12. README.
+
+## Fase 6: Validación
+
+1. Checklist responsive.
+2. Checklist accesibilidad.
+3. Checklist SEO.
+4. Checklist rendimiento.
+5. Checklist conversión.
+6. Posibles pruebas A/B.
+7. Instrucciones para ejecutar.
+
+---
+
+# 22. CRITERIOS DE ACEPTACIÓN
+
+La landing se considera terminada únicamente cuando:
+
+* El mensaje se entiende en menos de cinco segundos.
+* La marca se siente profesional y especializada.
+* El diseño no parece una plantilla genérica.
+* La página funciona correctamente en móvil.
+* No existe scroll horizontal.
+* Todos los CTA tienen un destino.
+* El formulario está validado.
+* El botón de WhatsApp utiliza una variable configurable.
+* El precio se mantiene configurable.
+* La página explica el producto sin tecnicismos.
+* Las funciones se presentan como beneficios.
+* El contenido no fomenta malas prácticas académicas.
+* El usuario puede comprender el flujo completo.
+* Los mockups representan funcionalidades reales.
+* El código está separado en componentes.
+* TypeScript no presenta errores.
+* Las animaciones respetan la reducción de movimiento.
+* La estructura SEO está implementada.
+* Las preguntas frecuentes tienen datos estructurados.
+* No existen testimonios o cifras inventadas.
+* El diseño conserva coherencia visual.
+* La página está preparada para conectarse posteriormente con el backend.
+* El resultado puede ejecutarse localmente.
+
+---
+
+# 23. RESULTADO FINAL ESPERADO
+
+El resultado debe sentirse como una landing page premium de un SaaS especializado en gestión académica y operación de empresas de asesoría.
+
+Debe lograr que el visitante piense:
+
+> Esta plataforma entiende exactamente cómo funciona mi negocio.
+
+Debe mostrar que la solución permite pasar de una operación dispersa y manual a una operación:
+
+* Centralizada.
+* Medible.
+* Profesional.
+* Ordenada.
+* Escalable.
+* Transparente.
+
+Comienza ahora con la estrategia, define la marca y luego desarrolla la landing completa.
+
+No te detengas únicamente en la propuesta visual.
+
+Entrega también todo el código funcional, organizado y listo para ejecutar.

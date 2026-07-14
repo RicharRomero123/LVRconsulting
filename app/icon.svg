@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" fill="none">
+  <defs>
+    <linearGradient id="madre" x1="16.9" y1="16.9" x2="29.1" y2="29.1" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#4F46E5" />
+      <stop offset="1" stop-color="#3730A3" />
+    </linearGradient>
+    <clipPath id="progreso">
+      <rect x="16.9" y="2.9" width="12.2" height="12.2" rx="3.6" />
+    </clipPath>
+  </defs>
+
+  <rect x="3.8" y="3.8" width="10.4" height="10.4" rx="2.9" stroke="#4F46E5" stroke-width="1.8" stroke-opacity="0.35" />
+
+  <g clip-path="url(#progreso)">
+    <rect x="16.9" y="2.9" width="12.2" height="12.2" fill="#E2E8F0" />
+    <rect x="16.9" y="7.5" width="12.2" height="7.6" fill="#06B6D4" />
+  </g>
+
+  <rect x="2.9" y="16.9" width="12.2" height="12.2" rx="3.6" fill="#8B5CF6" />
+  <rect x="16.9" y="16.9" width="12.2" height="12.2" rx="3.6" fill="url(#madre)" />
+</svg>
